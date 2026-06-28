@@ -1,0 +1,133 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html,
+body{
+    width:100%;
+    height:100%;
+    overflow:hidden;
+    background:#111;
+    font-family:sans-serif;
+}
+
+#app{
+
+    position:relative;
+
+    width:390px;
+    height:844px;
+
+    margin:auto;
+
+    overflow:hidden;
+
+    background:#000;
+
+}
+
+/* ------------------------ */
+/* FIRST PAGE */
+/* ------------------------ */
+
+#page1{
+
+    position:absolute;
+
+    inset:0;
+
+    z-index:1;
+
+}
+
+#grid1{
+
+    width:100%;
+    height:100%;
+    object-fit:cover;
+
+}
+
+/* ------------------------ */
+/* RED COVER */
+/* ------------------------ */
+
+#cover{
+
+    position:absolute;
+
+    inset:0;
+
+    z-index:2;
+
+    overflow:hidden;
+
+    pointer-events:none;
+
+}
+
+/* THIS IMAGE IS MOVED */
+
+#grid2{
+    position:absolute;
+    top:0;
+    left:-100%;
+
+    height:100%;
+    width:auto;
+
+    transition:left 1.5s cubic-bezier(.22,1,.36,1);
+}
+
+/* Invisible Tap Areas */
+
+#leftTap,
+#rightTap{
+
+    position:absolute;
+
+    top:0;
+
+    width:50%;
+
+    height:100%;
+
+    z-index:9999;
+
+    cursor:pointer;
+
+    background:transparent;
+
+}
+
+#leftTap{
+
+    left:0;
+
+}
+
+#rightTap{
+
+    right:0;
+
+}
+
+#letter1{
+
+    position:absolute;
+
+    top:0;
+
+    left:-100%;
+
+    height:100%;
+
+    width:auto;
+
+    transition:left 1.5s cubic-bezier(.22,1,.36,1);
+
+    z-index:3;
+
+}
